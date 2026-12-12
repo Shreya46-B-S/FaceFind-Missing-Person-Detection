@@ -1,0 +1,19 @@
+
+# Large FaceNet model files
+20170512-110547/*.pb
+20170512-110547/*.data-*
+20170512-110547/*.index
+20170512-110547/*.meta
+
+# Personal data
+user_data.db
+static/test/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+venv/
+.venv/
